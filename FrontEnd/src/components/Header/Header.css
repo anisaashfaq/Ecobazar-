@@ -1,0 +1,126 @@
+/* Header & Cart Drawer Styles */
+
+.Navbar {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.top-bar {
+  background-color: #f7f9fa;
+  font-size: 0.8rem;
+}
+
+.top-bar select {
+  font-size: 0.8rem;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.auth-links a:hover {
+  text-decoration: underline !important;
+}
+
+.middle-bar {
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.search-bar {
+  background-color: #f3f4f6;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+.search-bar input:focus {
+  box-shadow: none;
+  background-color: #f3f4f6;
+}
+
+.search-btn {
+  background-color: #00b517 !important;
+  border-radius: 0 8px 8px 0;
+  font-weight: 550;
+}
+
+.search-btn:hover {
+  background-color: #008a10 !important;
+}
+
+.hover-text-white {
+  transition: color 0.2s ease;
+}
+
+.hover-text-white:hover {
+  color: #ffffff !important;
+}
+
+.bottom-bar {
+  border-bottom: 3px solid #00b517;
+}
+
+/* Cart Slide-out Drawer */
+.cart-drawer-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(2px);
+  z-index: 1040;
+  animation: fadeInCart 0.25s ease-out;
+}
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  max-width: 440px;
+  z-index: 1050;
+  background: #ffffff;
+  animation: slideLeftCart 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-item-card {
+  transition: border-color 0.2s ease;
+}
+
+.cart-item-card:hover {
+  border-color: #00b517 !important;
+}
+
+.cart-item-thumb {
+  width: 65px;
+  height: 65px;
+  object-fit: cover;
+  background-color: #f8fafc;
+}
+
+.cart-item-quantity button {
+  background: none;
+  border: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.cart-item-quantity button:hover {
+  background-color: #f3f4f6;
+}
+
+/* Animations */
+@keyframes fadeInCart {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideLeftCart {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}

@@ -1,0 +1,75 @@
+:root{
+
+    --Primary : #00B207;
+    --SoftPrimary: #84D187;
+    --HardPrimary: #2C742F;
+}
+
+/* Background */
+.login-container {
+  height: 70vh;
+ 
+}
+
+/* Card */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* Inputs */
+.form-control {
+  padding: 12px 20px;
+  border-radius: 50px;
+}
+
+/* Eye icon */
+.eye-icon {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  cursor: pointer;
+}
+
+/* Button */
+.btn-success {
+
+    --bs-btn-bg: var(--Primary);
+    --bs-btn-border-color: var(--Primary);
+    --bs-btn-hover-bg: var(--SoftPrimary);
+    --bs-btn-hover-border-color: var(--SoftPrimary);
+    --bs-btn-active-bg: var(--HardPrimary);
+    --bs-btn-active-border-color: var(--HardPrimary);
+    --bs-btn-border-radius:5px;
+}
+  
+
+
+/* Responsive tweak */
+@media (max-width: 576px) {
+  .login-card {
+    padding: 20px;
+  }
+}
+
+/* Footer */
+.footer {
+  background: #0f2d2f;
+  color: #ccc;
+}
+
+.footer h6 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+.footer p:hover {
+  color: #28a745;
+}

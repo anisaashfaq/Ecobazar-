@@ -1,0 +1,169 @@
+/* Admin Dashboard Styling */
+
+:root {
+  --admin-bg: #f8fafc;
+  --admin-primary: #00b517;
+  --admin-primary-hover: #008a10;
+  --admin-text-dark: #1e293b;
+  --admin-border-color: #e2e8f0;
+}
+
+.admin-container {
+  background-color: var(--admin-bg);
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--admin-text-dark);
+}
+
+/* Header */
+.admin-header {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--admin-border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.admin-logo {
+  height: 40px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.admin-title {
+  font-weight: 800;
+  font-size: 1.45rem;
+  letter-spacing: -0.5px;
+  color: var(--admin-text-dark);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Stats Cards */
+.admin-stat-card {
+  border-radius: 16px;
+  background: #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05) !important;
+}
+
+.icon-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+/* Search and Toolbar */
+.search-wrapper input {
+  font-size: 0.95rem;
+  border: 1px solid var(--admin-border-color);
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.search-wrapper input:focus {
+  border-color: var(--admin-primary);
+  box-shadow: 0 0 0 3px rgba(0, 181, 23, 0.15);
+  outline: none;
+}
+
+.btn-success {
+  background-color: var(--admin-primary) !important;
+  border-color: var(--admin-primary) !important;
+  transition: background-color 0.2s;
+}
+
+.btn-success:hover {
+  background-color: var(--admin-primary-hover) !important;
+  border-color: var(--admin-primary-hover) !important;
+}
+
+/* Table styling */
+.product-table-row {
+  transition: background-color 0.2s;
+}
+
+.product-table-row:hover {
+  background-color: rgba(0, 181, 23, 0.02) !important;
+}
+
+.product-thumb {
+  width: 52px;
+  height: 52px;
+  object-fit: cover;
+  border-radius: 8px;
+  background-color: #f1f5f9;
+}
+
+.action-btn {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% !important;
+  transition: all 0.2s;
+}
+
+.action-btn i {
+  font-size: 0.85rem;
+}
+
+/* Modals Overlay */
+.admin-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.admin-modal-card {
+  width: 100%;
+  max-width: 580px;
+  border-radius: 20px;
+  background: #ffffff;
+  animation: slideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+/* Modal form input focus */
+.admin-modal-card input:focus, 
+.admin-modal-card textarea:focus {
+  border-color: var(--admin-primary);
+  box-shadow: 0 0 0 3px rgba(0, 181, 23, 0.15);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

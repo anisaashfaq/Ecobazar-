@@ -1,0 +1,20 @@
+.footer {
+  background-color: #1a2e1a;
+  border-top: none;
+}
+
+.footer-link {
+  cursor: pointer;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #ffffff !important;
+  padding-left: 4px;
+}
+
+.payment-badges span {
+  font-size: 0.75rem;
+  font-weight: 550;
+  border-radius: 4px;
+}
